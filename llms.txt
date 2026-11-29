@@ -8,11 +8,12 @@
 - 주요 브랜드: LG전자 H&A, 상쾌환, Mercedes-Benz, Volkswagen, BMW, BMW MINI, Stella Artois, 카카오게임즈, 미래엔, BRITA
 - 수상: 2021 대한민국 디지털광고대상 전 부문 대상(과기정통부 장관상), 2022 동 글로벌캠페인 부문 금상 (모두 LG전자 H&A), 2018 웹어워드코리아 브랜드 프로모션 부문 최우수상 (BMW DO MORE)
 - 활동: 2024 YouTube Works Award 심사위원
+- 강의·멘토링: 2019년부터 광고·마케팅 직무 특강, 기획서 작성 실습, 멘토링 45개 프로그램 진행 (135시간 이상, 참여 1,500명 이상) — KOBACO 광고교육원, 서울특별시교육청 교육연수원, 소셜멘토링 잇다, 대학 19곳 등
 - 학력: 연세대학교 언론홍보대학원 광고PR 전공 석사 (2026.08 졸업), 세종대학교 디지털콘텐츠학과/신문방송학과 복수전공 졸업
 - 자격: IAA Diploma (국제광고인자격)
 
 ## 페이지
-- [포트폴리오 (한국어)](https://enthusiast-marketing.github.io/AE_Kwonyongwook/): 경력, 주요 캠페인 25건, 수상, 학력, 기고, FAQ
+- [포트폴리오 (한국어)](https://enthusiast-marketing.github.io/AE_Kwonyongwook/): 경력, 주요 캠페인 25건, 수상, 기고, 강의·멘토링 이력, 학력, FAQ
 - [Portfolio (English)](https://enthusiast-marketing.github.io/AE_Kwonyongwook/en/): English summary
 
 ## 기고 (필명 광고기획자K)

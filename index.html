@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="en" href="https://enthusiast-marketing.github.io/AE_Kwonyongwook/en/" />
 <link rel="alternate" hreflang="x-default" href="https://enthusiast-marketing.github.io/AE_Kwonyongwook/" />
 <meta property="og:locale" content="ko_KR">
-<meta property="article:modified_time" content="2026-10-07T00:00:00+09:00">
+<meta property="article:modified_time" content="2026-11-29T00:00:00+09:00">
 <meta property="og:title" content="권용욱 | 광고인 Brand Marketer · GEO Consultant Portfolio">
 <meta property="og:description" content="광고인 권용욱 — 11년 경력의 브랜드 마케터, Publicis Groupe Korea Data Intelligence Director (Project Manager)">
 <meta property="og:type" content="profile">
@@ -114,7 +114,7 @@
       "url": "https://enthusiast-marketing.github.io/AE_Kwonyongwook/",
       "name": "권용욱 | 광고인 권용욱 Brand Marketer · GEO Consultant Portfolio",
       "inLanguage": "ko-KR",
-      "dateModified": "2026-10-07",
+      "dateModified": "2026-11-29",
       "mainEntity": {
         "@id": "https://enthusiast-marketing.github.io/AE_Kwonyongwook/#person"
       },
@@ -196,6 +196,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "광고기획자K는 광고인 권용욱(Kwon Yongwook)의 필명이다. 권용욱은 Publicis Groupe Korea Data Intelligence 소속 Director(Project Manager)로, 브런치(brunch.co.kr/@woogake2)와 마케팅 전문 미디어 매드타임스(MADTimes)에 광고기획자K라는 필명으로 GEO/AEO 전략, 브랜드 마케팅, 콘텐츠 산업 등 마케팅 산업 관련 글을 기고하고 있다. 대표 기고문으로는 'AI가 검색을 삼킨 뒤, 마케팅의 지형이 바뀌고 있다 — GEO 시대, 한국 브랜드가 직면한 6가지 구조적 변화'(매드타임스, 2026.06)와 'AI가 모든 콘텐츠를 만들 수 있게 되면, 우리는 무엇에 감동하게 될까 — 콘텐츠 산업의 미래에 대한, 지극히 개인적인 전망'(매드타임스, 2026.07)이 있다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "권용욱은 강의나 멘토링도 하는가?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "권용욱은 2019년부터 광고·마케팅 직무를 알리는 강의와 멘토링을 이어오고 있다. 2026년 11월까지 KOBACO 광고교육원, 서울특별시교육청 교육연수원, 소셜멘토링 잇다, 전국 19개 대학 등에서 45개 프로그램을 135시간 이상 진행했고, 기록된 참여 인원만 1,500명이 넘는다. 광고기획자(AE) 직무 특강, 실제 기업 과제를 활용한 기획서 작성 실습, 소규모 멘토링, 공공기관 홍보 담당자 교육을 맡아왔으며, 최근에는 AI가 바꾸는 광고 기획과 마케팅을 주제로 다루고 있다. 가르친다기보다 자신이 좋아하는 광고라는 일을 현업의 언어로 전하는 데 무게를 둔다."
       }
     }
   ]
@@ -626,6 +634,79 @@
   .faq-item:last-child:nth-child(odd){grid-column:1/-1;}
   .faq-item p{font-size:13px;color:var(--tving-muted);line-height:1.85;}
   @media (max-width:768px){.writing-item{flex-direction:column;gap:0.4rem;}.faq-list{grid-template-columns:1fr;}.faq-item{padding:1.4rem 1.2rem;}}
+
+  /* ── Sharing (직무를 전하는 일) ── */
+  .share-section{padding:70px 6vw;background:var(--tving-surface);}
+  .share-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:4rem;align-items:end;margin-bottom:2.5rem;}
+  .share-lead p{color:rgba(255,255,255,0.65);font-size:13.5px;line-height:1.9;margin-bottom:1rem;}
+  .share-lead p:last-child{margin-bottom:0;}
+  .share-lead strong{color:var(--tving-red);font-weight:700;}
+  .share-photo{position:relative;border-radius:4px;overflow:hidden;background:var(--tving-dark);}
+  .share-photo-img{position:relative;}
+  .share-photo img{display:block;width:100%;height:auto;filter:grayscale(0.3) brightness(0.86) contrast(1.06);}
+  .share-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(13,13,13,0.85) 0%,transparent 38%);pointer-events:none;}
+  .share-photo figcaption{position:absolute;left:1.4rem;right:1.4rem;bottom:1.1rem;z-index:2;font-size:12px;color:rgba(255,255,255,0.7);line-height:1.6;}
+  .share-photo figcaption b{color:#fff;font-weight:700;}
+  .share-me{position:absolute;z-index:2;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;pointer-events:none;}
+  .share-me span{background:var(--tving-red);color:#fff;font-size:11px;font-weight:700;letter-spacing:0.04em;padding:3px 9px;border-radius:2px;white-space:nowrap;}
+  .share-me i{width:1px;height:22px;background:var(--tving-red);}
+  .share-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--tving-border);border:1px solid var(--tving-border);margin-top:2.5rem;}
+  .share-stat{background:var(--tving-surface2);padding:1.6rem 1.8rem;}
+  .share-stat-num{font-family:var(--font-display);font-size:2.8rem;line-height:1;color:var(--tving-text);}
+  .share-stat-num span{color:var(--tving-red);}
+  .share-stat-label{font-size:11px;color:var(--tving-muted);letter-spacing:0.06em;margin-top:6px;}
+  .share-note{font-size:11px;color:var(--tving-dim);margin-top:0.8rem;}
+  .share-sub{font-size:15px;font-weight:700;margin:3.2rem 0 0;}
+  .share-sub small{display:block;font-size:12.5px;font-weight:400;color:var(--tving-muted);margin-top:4px;}
+  .share-section .why-grid{margin-top:1.4rem;}
+  .share-kind{font-size:10px;font-weight:700;letter-spacing:0.1em;color:var(--tving-red);margin-bottom:0.5rem;}
+  .share-strip{margin-top:1.4rem;}
+  .share-strip img{aspect-ratio:3.1/1;object-fit:cover;}
+  .share-list{margin-top:1.4rem;border-top:1px solid var(--tving-border);}
+  .share-item{display:flex;align-items:flex-start;gap:2rem;padding:1.2rem 0;border-bottom:1px solid var(--tving-border);}
+  .share-item time{font-size:12px;color:var(--tving-dim);min-width:64px;padding-top:2px;white-space:nowrap;}
+  .share-item-info{flex:1;}
+  .share-item-title{font-size:14px;font-weight:700;line-height:1.6;}
+  .share-item-sub{font-size:12px;color:var(--tving-muted);margin-top:2px;line-height:1.7;}
+  .share-all{margin-top:1.6rem;border:1px solid var(--tving-border);background:var(--tving-surface2);}
+  .share-all summary{cursor:pointer;list-style:none;padding:1rem 1.4rem;font-size:13px;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:1rem;}
+  .share-all summary::-webkit-details-marker{display:none;}
+  .share-all summary::after{content:'+';font-family:var(--font-display);font-size:1.5rem;line-height:1;color:var(--tving-red);}
+  .share-all[open] summary::after{content:'–';}
+  .share-all summary:hover{color:var(--tving-red);}
+  .share-all summary:focus-visible{outline:2px solid var(--tving-red);outline-offset:-2px;}
+  .share-all-body{padding:0 1.4rem 1.2rem;}
+  .share-year{display:grid;grid-template-columns:90px minmax(0,1fr);gap:1.2rem;padding:1.2rem 0;border-top:1px solid var(--tving-border);}
+  .share-year-num{font-family:var(--font-display);font-size:1.9rem;line-height:1;color:var(--tving-text);}
+  .share-year-num small{display:block;font-family:var(--font-body);font-size:11px;color:var(--tving-dim);margin-top:6px;}
+  .share-rows{list-style:none;}
+  .share-rows li{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:1rem;padding:0.55rem 0;font-size:12.5px;line-height:1.6;border-bottom:1px solid rgba(255,255,255,0.05);}
+  .share-rows li:last-child{border-bottom:none;}
+  .share-rows time{color:var(--tving-dim);font-size:11.5px;white-space:nowrap;font-variant-numeric:tabular-nums;}
+  .share-rows strong{display:block;font-weight:700;color:var(--tving-text);}
+  .share-rows span{color:var(--tving-muted);}
+  .share-rows em{font-style:normal;font-size:11px;color:var(--tving-dim);white-space:nowrap;text-align:right;}
+  @media (max-width:768px){
+    .nav-logo{flex-shrink:0;white-space:nowrap;}
+    .nav-logo span{white-space:nowrap;}
+    .nav-links{overflow-x:auto;scrollbar-width:none;flex-wrap:nowrap;min-width:0;margin-left:1rem;}
+    .nav-links::-webkit-scrollbar{display:none;}
+    .nav-links li{flex-shrink:0;}
+    .share-head{grid-template-columns:1fr;gap:1.6rem;}
+    .share-stats{grid-template-columns:1fr 1fr;}
+    .share-stat{padding:1.2rem;}
+    .share-stat-num{font-size:2.2rem;}
+    .share-photo::after{display:none;}
+    .share-photo figcaption{position:static;font-size:11.5px;padding:0.8rem 1rem 0.9rem;background:var(--tving-dark);}
+    .share-me span{font-size:10px;padding:2px 7px;}
+    .share-me i{height:14px;}
+    .share-strip img{aspect-ratio:2/1;}
+    .share-item{flex-direction:column;gap:0.3rem;}
+    .share-year{grid-template-columns:1fr;gap:0.6rem;}
+    .share-rows li{grid-template-columns:1fr;gap:0.1rem;padding:0.7rem 0;}
+    .share-rows em{text-align:left;white-space:normal;}
+    .share-all-body{padding:0 1rem 1rem;}
+  }
 </style>
 </head>
 <body>
@@ -639,6 +720,7 @@
     <li><a href="#awards">수상/학력</a></li>
     <li><a href="#about">소개</a></li>
     <li><a href="#writing">기고</a></li>
+    <li><a href="#sharing">전하는 일</a></li>
     <li><a href="#faq">FAQ</a></li>
     <li><a class="nav-linkedin" href="https://www.linkedin.com/in/yongwook-kwon-16a067140/" target="_blank">🔗 LinkedIn</a></li>
   </ul>
@@ -1318,6 +1400,165 @@
 
 <div class="section-divider"></div>
 
+<section class="share-section" id="sharing">
+  <div class="share-head">
+    <div>
+      <span class="section-label">Sharing the Craft</span>
+      <h2 class="section-title">좋아하는 일은,<br>자꾸 말하고 싶어집니다</h2>
+      <div class="share-lead" style="margin-top:1.4rem">
+        <p>2019년 봄, 대학생 열 명과 마주 앉은 직무 멘토링이 시작이었습니다. 그 뒤로 8년째 강의실과 줌 화면 앞에 서고 있습니다.</p>
+        <p>광고기획자는 어떤 하루를 보내는지, 브리프 한 장이 어떻게 캠페인이 되는지, 11년을 하고도 이 일이 왜 아직 재미있는지. <strong>현장에서 겪은 그대로</strong>를 들고 갑니다.</p>
+        <p>주제는 업을 따라 움직였습니다. 처음에는 AE라는 직무를 소개했고, 지금은 AI가 바꾸는 광고 기획과 마케팅을 함께 이야기합니다. 듣는 분들도 대학생에서 취업준비생, 공공기관 홍보 담당자로 넓어졌습니다.</p>
+      </div>
+    </div>
+    <figure class="share-photo">
+      <div class="share-photo-img">
+        <img loading="lazy" decoding="async" src="img/share-stage.webp" width="1500" height="754" alt="강당 연단에서 마이크를 들고 기업 과제 기획서 작성 실습을 진행하는 광고인 권용욱">
+        <div class="share-me" style="left:50.8%;top:63.5%"><span>여기, 접니다</span><i></i></div>
+      </div>
+      <figcaption><b>기업 과제 분석 · 기획서 작성 실습 세미나</b><br>2025.04 · 금융사 실제 과제를 놓고 취업준비생들과 4시간</figcaption>
+    </figure>
+  </div>
+
+  <div class="share-stats">
+    <div class="share-stat"><div class="share-stat-num">8<span>년째</span></div><div class="share-stat-label">2019년 3월부터 지금까지</div></div>
+    <div class="share-stat"><div class="share-stat-num">45</div><div class="share-stat-label">강의 · 멘토링 프로그램</div></div>
+    <div class="share-stat"><div class="share-stat-num">135<span>+</span></div><div class="share-stat-label">함께한 시간 (h)</div></div>
+    <div class="share-stat"><div class="share-stat-num">1,500<span>+</span></div><div class="share-stat-label">만난 사람 (명)</div></div>
+  </div>
+  <p class="share-note">2019.03 – 2026.11 진행 완료 기준 · 시간과 인원은 기록이 남아 있는 프로그램만 합산</p>
+
+  <h3 class="share-sub">네 가지 방식으로 전합니다<small>자리의 크기와 듣는 사람에 따라 이야기하는 방법을 바꿉니다</small></h3>
+  <div class="why-grid">
+    <div class="why-card"><div class="share-kind">직무 특강 21건</div><div class="why-title">검색으로는 안 나오는 직무 이야기</div><div class="why-desc">광고회사는 어떻게 굴러가는지, AE는 무엇으로 평가받는지, 신입의 첫 1년은 어떤지. 채용 공고에는 없는 현업의 디테일을 전합니다.</div></div>
+    <div class="why-card"><div class="share-kind">실습 · 워크숍 7건 · 정규과정 3건</div><div class="why-title">같이 써보는 기획서</div><div class="why-desc">실제 기업 과제를 놓고 조사 → 분석 → 인사이트 → 컨셉 → 실행 아이디어까지 갑니다. 제가 설명하는 시간보다 조별로 직접 써보는 시간이 깁니다.</div></div>
+    <div class="why-card"><div class="share-kind">멘토링 9건 · 해커톤 멘토 1건</div><div class="why-title">가까이 앉아 묻고 답하기</div><div class="why-desc">열 명 안팎의 자리에서 포트폴리오와 진로 고민을 듣습니다. 2019년 첫 자리부터 가장 오래 이어온 형식입니다.</div></div>
+    <div class="why-card"><div class="share-kind">공공 직무교육 2건 · 온라인 과정 2건</div><div class="why-title">현업을 위한 교육</div><div class="why-desc">공공기관 홍보 담당자와 승진 공무원 대상 홍보 전략 교육, KOBACO 온라인 광고교육 'IMC 마케팅 전략' 6차시 영상 강의를 맡았습니다.</div></div>
+  </div>
+
+  <figure class="share-photo share-strip">
+    <img loading="lazy" decoding="async" src="img/share-workshop.webp" width="1600" height="515" alt="조별로 둘러앉아 기획서 작성 실습을 하는 워크숍 현장과 '조사-분석-인사이트 발견-컨셉 도출-실행 아이디어' 진행 슬라이드">
+    <figcaption><b>조별 기획서 작성 워크숍</b> · 조사 20분, 인사이트와 컨셉 20분, 솔루션 토론 30분</figcaption>
+  </figure>
+
+  <h3 class="share-sub">기억에 남는 자리들</h3>
+  <div class="share-list">
+    <div class="share-item"><time datetime="2026-11">2026.11</time><div class="share-item-info"><div class="share-item-title">전남대학교 — AI활용 현직자 직무 부트캠프 (마케팅 편)</div><div class="share-item-sub">3주 과정 · 직무특강에 이어 소규모 부트캠프까지 이어 진행</div></div></div>
+    <div class="share-item"><time datetime="2026-09">2026.09</time><div class="share-item-info"><div class="share-item-title">서울특별시교육청 교육연수원 — 7급 승진자 과정 '공공기관 홍보 전략'</div><div class="share-item-sub">KOBACO 기관 맞춤형 교육 · 4시간 · 승진 공무원 대상</div></div></div>
+    <div class="share-item"><time datetime="2026-07">2026.07</time><div class="share-item-info"><div class="share-item-title">KOBACO 광고교육원 — 취업집중과정 광고기획반 이론수업</div><div class="share-item-sub">광고기획 · 디지털 마케팅 · 3일 15시간 · 2019년 취업멘토링 멘토로 시작한 인연</div></div></div>
+    <div class="share-item"><time datetime="2025-11">2025.11</time><div class="share-item-info"><div class="share-item-title">KOBACO 온라인 광고교육 — 광고기본트랙 'IMC 마케팅 전략'</div><div class="share-item-sub">영상 강의 6차시 촬영</div></div></div>
+    <div class="share-item"><time datetime="2025-04">2025.04</time><div class="share-item-info"><div class="share-item-title">시사저널 금융과정 — 기업 과제 분석 · 기획서 작성 실습</div><div class="share-item-sub">KB손해보험 · 교보생명 · 빗썸 과제 · 4시간 세미나</div></div></div>
+    <div class="share-item"><time datetime="2024-07">2024.07</time><div class="share-item-info"><div class="share-item-title">강남 취·창업허브센터 — 케이스 스터디: 광고기획(AE) 사례 실습 및 분석</div><div class="share-item-sub">6회 18시간 정규과정 · 청년 · 취업준비생 30명</div></div></div>
+    <div class="share-item"><time datetime="2019-03">2019.03</time><div class="share-item-info"><div class="share-item-title">삼육대학교 — 1:10 직무 멘토링</div><div class="share-item-sub">대학생 열 명과 두 시간 · 모든 것의 시작</div></div></div>
+  </div>
+
+  <details class="share-all">
+    <summary>전체 이력 45건 연도별로 보기</summary>
+    <div class="share-all-body">
+      <div class="share-year"><div class="share-year-num">2026<small>10건</small></div><ul class="share-rows">
+        <li><time datetime="2026-11-11">11.11</time><div><strong>동서울대학교</strong><span>AI 시대, 광고 콘텐츠 기획과 제작은 어떻게 달라지나?</span></div><em>직무특강 · 대면 · 1h</em></li>
+        <li><time datetime="2026-11-03">11.03 – 11.17</time><div><strong>전남대학교</strong><span>2026 AI활용 현직자 직무 부트캠프(3주) – 마케팅 편</span></div><em>정규과정 · 비대면 · 3회 · 6h</em></li>
+        <li><time datetime="2026-10-29">10.29</time><div><strong>대전보건과학대 (DSTAI)</strong><span>해커톤 캠프 멘토</span></div><em>해커톤 멘토 · 대면</em></li>
+        <li><time datetime="2026-10-27">10.27</time><div><strong>전남대학교</strong><span>2026 AI활용 현직자 직무특강 – 마케팅 편</span></div><em>직무특강 · 비대면 · 2h</em></li>
+        <li><time datetime="2026-10-13">10.13</time><div><strong>서울창조경제혁신센터</strong><span>서울 영커리언스 인턴십(가을학기) 직무 특강 – 마케팅/MD/홍보 편</span></div><em>직무특강 · 비대면 · 2h</em></li>
+        <li><time datetime="2026-09-17">09.17</time><div><strong>동의대학교</strong><span>2026 학생 성장 주기별 진로탐색 프로그램(1단계) – 광고기획 편</span></div><em>직무특강 · 비대면 · 2.5h</em></li>
+        <li><time datetime="2026-09-08">09.08</time><div><strong>서울특별시교육청 교육연수원</strong><span>7급 승진자 과정(2기) – 공공기관 홍보 전략</span></div><em>직무교육(공공) · 대면 · 4h</em></li>
+        <li><time datetime="2026-08-04">08.04</time><div><strong>서울창조경제혁신센터</strong><span>서울 영커리언스 인턴십(여름학기) 참여자 기초·역량 강화교육 – 마케팅/MD/홍보 편</span></div><em>직무특강 · 비대면 · 2h</em></li>
+        <li><time datetime="2026-07-06">07.06 – 07.09</time><div><strong>KOBACO 광고교육원</strong><span>2026 취업집중과정 광고기획반 이론수업 (광고기획·디지털 마케팅)</span></div><em>정규과정 · 대면 · 3회 · 15h</em></li>
+        <li><time datetime="2026-05-13">05.13</time><div><strong>동서울대학교</strong><span>AI 광고 크리에이티브 특강</span></div><em>직무특강 · 대면 · 1h</em></li>
+      </ul></div>
+      <div class="share-year"><div class="share-year-num">2025<small>11건</small></div><ul class="share-rows">
+        <li><time datetime="2025-11-11">11.11</time><div><strong>KOBACO 광고교육원</strong><span>온라인 광고교육 광고기본트랙 – IMC 마케팅 전략 (영상 강의 6차시 촬영)</span></div><em>온라인 콘텐츠 · 온라인(VOD) · 6회</em></li>
+        <li><time datetime="2025-10-16">10.16</time><div><strong>서경대학교</strong><span>세계 3대 광고 그룹 디렉터에게 듣는 미디어 직무 이야기</span></div><em>직무특강 · 비대면 · 2h</em></li>
+        <li><time datetime="2025-09-19">09.19</time><div><strong>KOBACO 광고교육원</strong><span>공공기관 광고홍보 교육 (공공기관 홍보담당자 대상 공개교육)</span></div><em>직무교육(공공) · 혼합(대면+Zoom) · 2h</em></li>
+        <li><time datetime="2025-09-18">09.18</time><div><strong>동서울대학교 디지털방송콘텐츠학과</strong><span>산업체 인사 특강</span></div><em>직무특강 · 대면 · 1.5h</em></li>
+        <li><time datetime="2025-07-21">07.21</time><div><strong>잇다</strong><span>취준 VOD 콘텐츠 공급 – 직무탐색: 광고기획자(AE)</span></div><em>온라인 콘텐츠 · 온라인(VOD)</em></li>
+        <li><time datetime="2025-07-16">07.16</time><div><strong>KOBACO 광고교육원</strong><span>2025 취업집중과정 현직자 취업특강</span></div><em>직무특강 · 대면 · 1.5h</em></li>
+        <li><time datetime="2025-06-24">06.24</time><div><strong>서울광역청년센터</strong><span>실전 캠페인 기획 워크숍 – 브랜드를 움직이는 마케터의 일</span></div><em>실습·워크숍 · 비대면 · 3h</em></li>
+        <li><time datetime="2025-05-30">05.30</time><div><strong>가톨릭관동대학교</strong><span>2025 온라인 현직자 직무 특강 – 미디어/광고 편</span></div><em>직무특강 · 비대면 · 2h</em></li>
+        <li><time datetime="2025-05-28">05.28</time><div><strong>강원대학교</strong><span>2025 강원대학교 졸업생 특화 프로그램 – 마케팅/MD 편</span></div><em>실습·워크숍 · 비대면 · 3h</em></li>
+        <li><time datetime="2025-04-19">04.19</time><div><strong>시사저널 금융과정 (KB손해보험·교보생명·빗썸 과제)</strong><span>세미나 – 기업과제 분석 및 기획실무 / 기획서 작성 실습</span></div><em>실습·워크숍 · 대면 · 4h</em></li>
+        <li><time datetime="2025-03-15">03.15</time><div><strong>일간스포츠 (MCN과정)</strong><span>세미나 – 기업과제 분석 및 기획실무 / 기획서 작성 실습</span></div><em>실습·워크숍 · 대면 · 4h</em></li>
+      </ul></div>
+      <div class="share-year"><div class="share-year-num">2024<small>4건</small></div><ul class="share-rows">
+        <li><time datetime="2024-07-08">07.08 – 07.27</time><div><strong>강남 취·창업허브센터</strong><span>케이스 스터디 – 광고기획(AE) 사례 실습 및 분석</span></div><em>정규과정 · 혼합 · 6회 · 18h</em></li>
+        <li><time datetime="2024-03-28">03.28</time><div><strong>목원대학교</strong><span>2024 언택트 직무박람회 – 9년간 4개의 광고회사를 경험한 대기업 광고기획자(AE)와 파헤치는 광고와 기획 직무</span></div><em>직무특강 · 비대면 · 2h</em></li>
+        <li><time datetime="2024-02-24">02.24</time><div><strong>우먼센스</strong><span>세미나 – 기업과제 분석 및 기획서 작성 실습 (식품)</span></div><em>실습·워크숍 · 대면 · 5h</em></li>
+        <li><time datetime="2024-01-27">01.27</time><div><strong>일간스포츠</strong><span>기업과제 분석 및 기획서 작성 실습 (콘텐츠 마케팅)</span></div><em>실습·워크숍 · 대면 · 5h</em></li>
+      </ul></div>
+      <div class="share-year"><div class="share-year-num">2023<small>7건</small></div><ul class="share-rows">
+        <li><time datetime="2023-11-25">11.25</time><div><strong>애드파워</strong><span>애드파워 멘토링</span></div><em>멘토링 · 대면</em></li>
+        <li><time datetime="2023-11-19">11.19 – 11.23</time><div><strong>머니투데이 실무프로젝트</strong><span>머니투데이 멘토링 (AE 직무)</span></div><em>멘토링 · 비대면 · 3회</em></li>
+        <li><time datetime="2023-10-18">10.18 – 11.05</time><div><strong>IT동아 실무프로젝트</strong><span>실무프로젝트 참가자 멘토링 (기획서 작성 실습)</span></div><em>멘토링 · 혼합 · 7회 · 10.5h</em></li>
+        <li><time datetime="2023-10-05">10.05</time><div><strong>한신대학교</strong><span>현직 광고기획전문가(AE)와 함께하는 광고기획 1 Day 직무체험</span></div><em>실습·워크숍 · 비대면 · 3h</em></li>
+        <li><time datetime="2023-08-03">08.03</time><div><strong>충북대학교</strong><span>온라인 현직자 직무 멘토링</span></div><em>멘토링 · 비대면 · 2h</em></li>
+        <li><time datetime="2023-07-31">07.31</time><div><strong>한양대학교 ERICA</strong><span>산업직무 특화과정 온라인 직무 특강 (디지털/미디어 산업)</span></div><em>직무특강 · 비대면 · 2h</em></li>
+        <li><time datetime="2023-07-04">07.04</time><div><strong>강원도일자리재단</strong><span>온라인 현직자 직무 특강 (광고 기획 편)</span></div><em>직무특강 · 비대면 · 2h</em></li>
+      </ul></div>
+      <div class="share-year"><div class="share-year-num">2022<small>4건</small></div><ul class="share-rows">
+        <li><time datetime="2022-09-16">09.16</time><div><strong>강원도일자리재단</strong><span>온라인 현직자 직무 특강 (광고/미디어 편)</span></div><em>직무특강 · 비대면 · 2h</em></li>
+        <li><time datetime="2022-07-27">07.27</time><div><strong>잇다</strong><span>22년 7월 온라인 현직자 직무 컨퍼런스 (광고/홍보 편)</span></div><em>직무특강 · 비대면 · 2h</em></li>
+        <li><time datetime="2022-01-20">01.20</time><div><strong>서울예술대학교</strong><span>2021 전문대학 글로벌 현장학습 온라인 현직자 직무 특강 (광고/마케팅 편)</span></div><em>직무특강 · 비대면 · 2h</em></li>
+        <li><time datetime="2022-01-10">01.10</time><div><strong>명지대학교</strong><span>온라인 현직자 직무 특강 (광고기획 편)</span></div><em>직무특강 · 비대면 · 2h</em></li>
+      </ul></div>
+      <div class="share-year"><div class="share-year-num">2021<small>3건</small></div><ul class="share-rows">
+        <li><time datetime="2021-11-30">11.30</time><div><strong>잇다</strong><span>온라인 현직자 직무 컨퍼런스 (광고/홍보)</span></div><em>직무특강 · 비대면 · 2h</em></li>
+        <li><time datetime="2021-10-27">10.27</time><div><strong>서원대학교</strong><span>2021년 현직자 참견 시점 – 온라인 직무 특강 (광고/홍보/디자인 편)</span></div><em>직무특강 · 비대면 · 2h</em></li>
+        <li><time datetime="2021-01-21">01.21</time><div><strong>성균관대학교</strong><span>온라인 직무 특강 (인문/사회계)</span></div><em>직무특강 · 비대면 · 2.5h</em></li>
+      </ul></div>
+      <div class="share-year"><div class="share-year-num">2020<small>4건</small></div><ul class="share-rows">
+        <li><time datetime="2020-12-06">12.06</time><div><strong>마포구</strong><span>12월 마포구 온라인 현직자 멘토링 (광고/홍보 편)</span></div><em>멘토링 · 비대면 · 2h</em></li>
+        <li><time datetime="2020-11-26">11.26</time><div><strong>아주대학교</strong><span>온라인 여대생 특화 직무 특강 (광고분야 편)</span></div><em>직무특강 · 비대면 · 2h</em></li>
+        <li><time datetime="2020-11-04">11.04</time><div><strong>경기대학교</strong><span>2020년 온라인 직무박람회 (3일차 멘토링)</span></div><em>멘토링 · 비대면 · 5h</em></li>
+        <li><time datetime="2020-10-08">10.08</time><div><strong>호서대학교</strong><span>온라인 직무 멘토링 (광고 편)</span></div><em>멘토링 · 비대면 · 2h</em></li>
+      </ul></div>
+      <div class="share-year"><div class="share-year-num">2019<small>2건</small></div><ul class="share-rows">
+        <li><time datetime="2019-07-15">07.15 – 09.15</time><div><strong>KOBACO 광고교육원</strong><span>2019 KOBACO 취업멘토링 – 현직 선배와 함께하는 취업멘토링 (AE 멘토, 3개월)</span></div><em>멘토링 · 대면</em></li>
+        <li><time datetime="2019-03-26">03.26</time><div><strong>삼육대학교</strong><span>1:10 직무 멘토링 (외국계/해외영업/유통)</span></div><em>멘토링 · 대면 · 2h</em></li>
+      </ul></div>
+    </div>
+  </details>
+
+  <h3 class="share-sub">불러주신 곳<small>대학 19곳을 포함해 32개 기관 · 다수는 소셜멘토링 잇다를 통해 연결되었습니다</small></h3>
+  <div class="brands-grid" style="margin-top:1.2rem">
+      <span class="brand-chip">KOBACO 광고교육원</span>
+      <span class="brand-chip">서울특별시교육청 교육연수원</span>
+      <span class="brand-chip">서울창조경제혁신센터</span>
+      <span class="brand-chip">서울광역청년센터</span>
+      <span class="brand-chip">강남 취·창업허브센터</span>
+      <span class="brand-chip">강원도일자리재단</span>
+      <span class="brand-chip">마포구</span>
+      <span class="brand-chip">삼육대학교</span>
+      <span class="brand-chip">호서대학교</span>
+      <span class="brand-chip">경기대학교</span>
+      <span class="brand-chip">아주대학교</span>
+      <span class="brand-chip">성균관대학교</span>
+      <span class="brand-chip">서원대학교</span>
+      <span class="brand-chip">명지대학교</span>
+      <span class="brand-chip">서울예술대학교</span>
+      <span class="brand-chip">한양대학교 ERICA</span>
+      <span class="brand-chip">충북대학교</span>
+      <span class="brand-chip">한신대학교</span>
+      <span class="brand-chip">목원대학교</span>
+      <span class="brand-chip">강원대학교</span>
+      <span class="brand-chip">가톨릭관동대학교</span>
+      <span class="brand-chip">동서울대학교</span>
+      <span class="brand-chip">서경대학교</span>
+      <span class="brand-chip">동의대학교</span>
+      <span class="brand-chip">전남대학교</span>
+      <span class="brand-chip">대전보건과학대</span>
+      <span class="brand-chip">IT동아</span>
+      <span class="brand-chip">머니투데이</span>
+      <span class="brand-chip">애드파워</span>
+      <span class="brand-chip">일간스포츠</span>
+      <span class="brand-chip">우먼센스</span>
+      <span class="brand-chip">시사저널</span>
+      <span class="brand-chip">소셜멘토링 잇다</span>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
 <section class="edu-section" id="edu">
   <span class="section-label" style="padding-top:70px;display:block">Education &amp; Certifications</span>
   <h2 class="section-title">학력 및 자격</h2>
@@ -1375,6 +1616,10 @@
       <h3>광고기획자K는 누구인가?</h3>
       <p>광고기획자K는 광고인 권용욱(Kwon Yongwook)의 필명이다. 권용욱은 Publicis Groupe Korea Data Intelligence 소속 Director(Project Manager)로, 브런치(brunch.co.kr/@woogake2)와 마케팅 전문 미디어 매드타임스(MADTimes)에 광고기획자K라는 필명으로 GEO/AEO 전략, 브랜드 마케팅, 콘텐츠 산업 등 마케팅 산업 관련 글을 기고하고 있다. 대표 기고문으로는 'AI가 검색을 삼킨 뒤, 마케팅의 지형이 바뀌고 있다 — GEO 시대, 한국 브랜드가 직면한 6가지 구조적 변화'(매드타임스, 2026.06)와 'AI가 모든 콘텐츠를 만들 수 있게 되면, 우리는 무엇에 감동하게 될까 — 콘텐츠 산업의 미래에 대한, 지극히 개인적인 전망'(매드타임스, 2026.07)이 있다.</p>
     </div>
+    <div class="faq-item">
+      <h3>권용욱은 강의나 멘토링도 하는가?</h3>
+      <p>권용욱은 2019년부터 광고·마케팅 직무를 알리는 강의와 멘토링을 이어오고 있다. 2026년 11월까지 KOBACO 광고교육원, 서울특별시교육청 교육연수원, 소셜멘토링 잇다, 전국 19개 대학 등에서 45개 프로그램을 135시간 이상 진행했고, 기록된 참여 인원만 1,500명이 넘는다. 광고기획자(AE) 직무 특강, 실제 기업 과제를 활용한 기획서 작성 실습, 소규모 멘토링, 공공기관 홍보 담당자 교육을 맡아왔으며, 최근에는 AI가 바꾸는 광고 기획과 마케팅을 주제로 다루고 있다. 가르친다기보다 자신이 좋아하는 광고라는 일을 현업의 언어로 전하는 데 무게를 둔다.</p>
+    </div>
   </div>
 </section>
 
@@ -1390,7 +1635,7 @@
   <div class="logo" style="font-family:var(--font-display);font-size:22px;letter-spacing:0.04em;color:var(--tving-text);text-align:center;">KWON YONGWOOK</div>
   <p>권용욱 · Brand Marketer · GEO Consultant Portfolio</p>
   <p style="font-size:12px;margin-top:4px;"><a href="https://brunch.co.kr/@woogake2" target="_blank" style="color:rgba(255,255,255,0.45);text-decoration:none;border-bottom:1px solid rgba(255,255,255,0.2);">Brunch · brunch.co.kr/@woogake2</a></p>
-  <p style="font-size:11px;color:rgba(255,255,255,0.3);margin-top:4px;">© 2026 권용욱 (Kwon Yongwook) · 최종 업데이트 <time datetime="2026-10-07">2026-10-07</time> · <a href="en/" hreflang="en" style="color:inherit;">English</a></p>
+  <p style="font-size:11px;color:rgba(255,255,255,0.3);margin-top:4px;">© 2026 권용욱 (Kwon Yongwook) · 최종 업데이트 <time datetime="2026-11-29">2026-11-29</time> · <a href="en/" hreflang="en" style="color:inherit;">English</a></p>
 </footer>
 
 </body>
